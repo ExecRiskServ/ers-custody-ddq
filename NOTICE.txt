@@ -1,0 +1,41 @@
+NOTICE
+
+Crypto Custody Due Diligence Questionnaire and Review Skill
+Copyright (c) 2026 Executive Risk Services
+
+This repository contains works under two licenses:
+
+1. The questionnaire content, control set, scoring rubric, and template
+   workbook are licensed under Creative Commons Attribution 4.0
+   International (CC BY 4.0). See LICENSE-CC-BY-4.0.md.
+
+2. The Claude skill, including SKILL.md and all bundled reference files,
+   is licensed under the Apache License, Version 2.0.
+   See LICENSE-APACHE-2.0.txt.
+
+TRADEMARKS
+
+"Executive Risk Services", "ERS", the Executive Risk Services wordmark,
+and the woven-sphere emblem are trademarks of Executive Risk Services.
+Nothing in either license grants any right to use these trademarks.
+Derivative works must not use the Executive Risk Services name, wordmark,
+or emblem, and must not state or imply endorsement by, or affiliation
+with, Executive Risk Services, except for the factual attribution
+required by CC BY 4.0.
+
+REQUIRED ATTRIBUTION (CC BY 4.0 works)
+
+Any use, adaptation, or redistribution of the questionnaire content,
+control set, scoring rubric, or template must include the following
+attribution in a reasonable manner:
+
+  "Based on the Executive Risk Services Crypto Custody DDQ methodology
+   (executiveriskservices.com), licensed under CC BY 4.0."
+
+If you modify the material, you must indicate that changes were made.
+
+NO WARRANTY
+
+This material is a security assessment methodology and is provided
+without warranty of any kind. It is not legal, financial, or insurance
+advice. See the license texts for the full disclaimers.
